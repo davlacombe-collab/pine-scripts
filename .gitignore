@@ -1,0 +1,9 @@
+# Screenshots and scratch files
+screenshots/
+*.png
+*.tmp
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
